@@ -1,157 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://agpneuroclinic.com/</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/index.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/about.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/stroke.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/migraine.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/bells-palsy.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/meningitis.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/parkinsons.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/seizures.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/neuropathy.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/neuropathic.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/dementia.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/GBS.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/multiple-sclerosis.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/knowyourdiseases/vertigo.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/back-strengthening.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/neck-strengthening.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/shoulder-strengthening.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/home-vestibular-exercises.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/headache-diary.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/seizure-diary.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/services.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/contact.html</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/pdf/exercises-for-back-strengthening.pdf</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/pdf/exercises-for-neck-strengthening.pdf</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/pdf/exercises-for-shoulder-strengthening.pdf</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/pdf/home-vestibular-exercises.pdf</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/pdf/headache-diary.pdf</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://agpneuroclinic.com/handout/pdf/seizure-diary.pdf</loc>
-  <lastmod>2024-06-23T12:09:16+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://agpneuroclinic.com/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agpneuroclinic.com/about.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/stroke.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/migraine.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/bells-palsy.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/meningitis.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/parkinsons.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/seizures.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/neuropathy.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/neuropathic.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/dementia.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/GBS.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/multiple-sclerosis.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/knowyourdiseases/vertigo.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/back-strengthening.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/neck-strengthening.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/shoulder-strengthening.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/home-vestibular-exercises.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/headache-diary.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/seizure-diary.html</loc></url>
+  <url><loc>https://agpneuroclinic.com/services.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agpneuroclinic.com/contact.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agpneuroclinic.com/handout/pdf/exercises-for-back-strengthening.pdf</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/pdf/exercises-for-neck-strengthening.pdf</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/pdf/exercises-for-shoulder-strengthening.pdf</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/pdf/home-vestibular-exercises.pdf</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/pdf/headache-diary.pdf</loc></url>
+  <url><loc>https://agpneuroclinic.com/handout/pdf/seizure-diary.pdf</loc></url>
 </urlset>
