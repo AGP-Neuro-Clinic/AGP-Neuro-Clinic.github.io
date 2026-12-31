@@ -1,0 +1,11 @@
+/* AGP business links: shared by the website, handouts and blog. */
+.agp-social-links{box-sizing:border-box;width:100%;padding:18px 16px;text-align:center;background:#103b64;color:#fff;font:inherit;line-height:1.35}
+.agp-social-links .agp-social-label{display:block;font-size:14px;font-weight:700;letter-spacing:.025em;color:inherit;margin:0 0 9px}
+.agp-social-links .agp-social-buttons{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;max-width:100%;margin:0 auto}
+.agp-social-links .agp-social-buttons a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:8px 13px;border:1px solid #b5cfe7;border-radius:8px;background:transparent;color:#fff!important;font-weight:700;font-size:14px;line-height:1.25;text-decoration:none!important;white-space:nowrap}
+.agp-social-links .agp-social-buttons a svg{display:block;flex:none}
+.agp-social-links .agp-social-buttons a:hover,.agp-social-links .agp-social-buttons a:focus-visible{background:#fff;color:#103b64!important;outline:2px solid #f4b342;outline-offset:2px}
+.agp-social-links--contact{margin:15px 0 0;border-radius:10px;background:#edf6fc;color:#103b64}
+.agp-social-links--contact .agp-social-buttons a{color:#103b64!important;border-color:#8aadc7;background:#fff}
+.agp-social-links--contact .agp-social-buttons a:hover,.agp-social-links--contact .agp-social-buttons a:focus-visible{color:#fff!important;background:#103b64}
+@media(max-width:360px){.agp-social-links .agp-social-buttons{gap:6px}.agp-social-links .agp-social-buttons a{padding:8px 10px;font-size:13px}}
